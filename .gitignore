@@ -59,3 +59,13 @@ startup_stm32*.s
 .DS_Store
 Thumbs.db
 
+### Local untracked preferences ###
+.clangd
+.vscode/
+CMakePresets.json
+JLink_debug.jdebug
+JLink_debug.jdebug.user
+UserCode/arena.cpp
+cmake/
+infrared_drivers.ioc
+
