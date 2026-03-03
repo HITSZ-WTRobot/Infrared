@@ -1,0 +1,6 @@
+[submodule "BasicComponents"]
+	path = Modules/BasicComponents
+	url = git@github.com:HITSZ-WTRobot-Packages/BasicComponents.git
+[submodule "Modules/BasicComponents"]
+	path = Modules/BasicComponents
+	url = git@github.com:HITSZ-WTRobot-Packages/BasicComponents.git
